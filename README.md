@@ -114,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/abhishekyadav77/Leetcode-Solutions/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/abhishekyadav77/Leetcode-Solutions/tree/master/0069-sqrtx) |
 | [0202-happy-number](https://github.com/abhishekyadav77/Leetcode-Solutions/tree/master/0202-happy-number) |
+| [0258-add-digits](https://github.com/abhishekyadav77/Leetcode-Solutions/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/abhishekyadav77/Leetcode-Solutions/tree/master/0268-missing-number) |
 | [0445-add-two-numbers-ii](https://github.com/abhishekyadav77/Leetcode-Solutions/tree/master/0445-add-two-numbers-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/abhishekyadav77/Leetcode-Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -671,6 +672,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/abhishekyadav77/Leetcode-Solutions/tree/master/0258-add-digits) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/abhishekyadav77/Leetcode-Solutions/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/abhishekyadav77/Leetcode-Solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/abhishekyadav77/Leetcode-Solutions/tree/master/2295-replace-elements-in-an-array) |
@@ -716,6 +718,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/abhishekyadav77/Leetcode-Solutions/tree/master/0258-add-digits) |
 | [1201-ugly-number-iii](https://github.com/abhishekyadav77/Leetcode-Solutions/tree/master/1201-ugly-number-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/abhishekyadav77/Leetcode-Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Rolling Hash
